@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is sarthak-debug and I'm a Computer Engineer, from Mumbai</h2>
+<h2 align="left">Hi 👋! My name is sarthak-debug and I'm a Computer Engineer</h2>
 
 ###
 
