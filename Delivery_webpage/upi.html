@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPI Payment</title>
+  <link rel="icon" href="C:\Users\ghara\Desktop\pro\option 2\photos\image1.png" type="image/icon type">
+  <link rel="stylesheet" href="upi-style.css">
+</head>
+<body>
+
+  <div class="payment-container">
+    <h1>UPI Payment</h1>
+
+    <form id="upiPaymentForm" class="payment-form">
+	
+      <div class="form-group">
+        <label for="upiId">UPI ID:</label>
+        <input type="text" id="upiId" name="upiId" placeholder="Enter your UPI ID" required>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" class="payment-button">Proceed to Pay</button>
+      </div>
+    </form>
+
+    <div id="paymentStatus" class="status-message"></div>
+  </div>
+  <script src="upi.js"></script><br><br><br><br>
+  <button type="button" class="return-button" onclick="location.href='D:/pro/option 2/mainn/intro.html'">Home<b>→</b></button>
+</body>
+</html>

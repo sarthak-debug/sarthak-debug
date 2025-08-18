@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="icon" href="D:\pro\option 2\photos\image1.png" type="image/icon type">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+  <header class="header">
+Our Appetizers
+	 <div class="containers">
+          
+            <nav>
+                <ul>
+                    <li><a href='D:\pro\option 2\index.html'>About Us</a></li>
+                    <li><a href="C:\Users\gharaT\Desktop\pro\option 2\index.html">Reviews</a></li>
+                    <li><a href="#cartItems">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+	</header>
+    <div id="products" class="product-list">
+      <div class="product">
+	 
+		<img src="D:\pro\option 2\photos\Dosa.jpg.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2> Masala Dosa</h2>
+        <p>Price: ₹80.00</p>
+        <button onclick="addToCart(1, 'Masala Dosa', 80)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+		  
+		  
+	 
+	  <div class="product">
+	   <img src="D:\pro\option 2\photos\pasta.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>White Pasta</h2>
+        <p>Price: ₹250.00</p>
+        <button onclick="addToCart(10, 'White Pasta', 250)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	 
+	  <div class="product">
+	   <img src="D:\pro\option 2\photos\tomato.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Tomato soup</h2>
+        <p>Price: ₹190.00</p>
+        <button onclick="addToCart(11, 'Tomato Soup', 190)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	  <div class="product">
+	   <img src="D:\pro\option 2\photos\vada pav.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Vada Pav</h2>
+        <p>Price: ₹20.00</p>
+        <button onclick="addToCart(12, 'Vada Pav', 20)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	 
+	  
+	 	   <div class="product">
+	   <img src="E:\pro\option 2\photos\Dhokla.webp" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Dhokla</h2>
+        <p>Price: ₹90.00</p>
+        <button onclick="addToCart(15, 'Dhokla', 90)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	   <div class="product">
+	   <img src="D:\pro\option 2\photos\noddles.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Noodles</h2>
+        <p>Price: ₹190.00</p>
+        <button onclick="addToCart(16, 'Noodles', 190)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	   <div class="product">
+	   <img src="D:\pro\option 2\photos\tea.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Special Chai</h2>
+        <p>Price: ₹17.00</p>
+        <button onclick="addToCart(17, 'Special Chai', 17)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	   <div class="product">
+	   <img src="D:\pro\option 2\photos\maxxx.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>manchurien</h2>
+        <p>Price: ₹150.00</p>
+        <button onclick="addToCart(16, 'manchurien', 150)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+    </div>
+
+    <div class="cart-section">
+      <h2>Food Cart</h2>
+      <ul id="cartItems" class="cart-items"></ul>
+      <p>Total: ₹<span id="cartTotal">0.00</span></p>
+      <button id="checkoutButton" onclick="proceedToCheckout()">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <script src="cart.js"></script>
+</body>
+</html>

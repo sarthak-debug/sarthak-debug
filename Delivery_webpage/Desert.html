@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our desert Recipes</title>
+  <link rel="icon" href="D:\pro\option 2\photos\image1.png" type="image/icon type">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+  <header class="header">
+    Our Desert Recipes
+	 <div class="containers">
+          
+            <nav>
+                <ul>
+                    <li><a href='D:\pro\option 2\index.html'>About Us</a></li>
+                    <li><a href="D:\Users\gharaT\Desktop\pro\option 2\index.html">Reviews</a></li>
+                    <li><a href="#cartItems">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+	</header>
+    <div id="products" class="product-list">
+      <div class="product">
+	 
+		<img src="D:\pro\option 2\photos\choco cake.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>choco cake</h2>
+        <p>Price: ₹105.00</p>
+        <button onclick="addToCart(1, 'chcoc cake', 105)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+
+		
+      <div class="product">
+	  <img src="D:\pro\option 2\photos\puff.jpeg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>special puff</h2>
+        <p>Price:₹150.00</p>
+        <button onclick="addToCart(2, 'speacial puff', 150)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+
+		
+      <div class="product">
+	  <img src="D:\pro\option 2\photos\pst.jpeg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>pastry</h2>
+        <p>Price:₹120.00</p>
+        <button onclick="addToCart(3, 'pastry', 120)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+		  
+	 
+	 	  
+	 
+	  <div class="product">
+	   <img src= "D:\pro\option 2\photos\mash.jpeg"alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Mashmellow</h2>
+        <p>Price: ₹350.00</p>
+        <button onclick="addToCart(6, 'Mashmellow', 350)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	
+	 	  
+	  
+	 	  
+	  
+	  <div class="product">
+	  <img src="D:\pro\option 2\photos\cki.jpeg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>choco pudding </h2>
+        <p>Price: ₹250.00</p>
+        <button onclick="addToCart(9, 'Choco Pudding', 2505)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+	 
+	  <div class="product">
+	   <img src="D:\pro\option 2\photos\cream.jpeg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Pie</h2>
+        <p>Price: ₹109.00</p>
+        <button onclick="addToCart(10, 'Pie', 109)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+		  
+		   <div class="product">
+	   <img src="D:\pro\option 2\photos\product-33.jpg" alt="" width="250" height="200" style="vertical-align:bottom">
+        <h2>Cream roll</h2>
+        <p>Price: ₹170.00</p>
+        <button onclick="addToCart(17, 'Cream roll', 170)">Add to Cart</button>
+		<button type="button" class="payment-button" onclick="location.href='#cartItems'">View Cart</button>
+      </div>
+	  
+    </div>
+
+    <div class="cart-section">
+      <h2>Food Cart</h2>
+      <ul id="cartItems" class="cart-items"></ul>
+      <p>Total: ₹<span id="cartTotal">0.00</span></p>
+      <button id="checkoutButton" onclick="proceedToCheckout()">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout - Billing Information</title>
+  <link rel="icon" href="D:\Users\ghara\Desktop\pro\option 2\photos\image1.png" type="image/icon type">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+  <header class="header">
+    Checkout
+	</header>
+
+    <div class="order-summary">
+      <h2>Order Summary</h2>
+      <ul id="summaryItems" class="cart-items"></ul><hr></hr>
+      <p>Total: ₹<span id="summaryTotal">0.00</span></p>
+    </div>
+
+    <div class="bill-section">
+      <h2>Billing Information</h2>
+      <form id="billingForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <button type="submit">Submit Order</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="cart.js"></script>
+  <script>
+    // Display the order summary on checkout page
+    displayOrderSummary();
+  </script>
+</body>
+</html>

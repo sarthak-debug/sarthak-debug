@@ -1,0 +1,239 @@
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #a3b6bb;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+ 
+}
+
+body {
+  background-image: url("D:/pro/option 2/photos/bse.jpg"); /* Add your image here */
+  background-size: cover; /* Ensures the image covers the entire area */
+ /* background-position: center;*/ /* Centers the image */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  padding: 10px;
+  color: #4C4C4C; 
+  display: flex;
+/* Adjust text color for better contrast */
+}
+
+/* Headings */
+.h2 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+
+}
+/* Container */
+.containers {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+	
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+	font-family: 'Fantasy', Papyrus;
+}
+
+nav ul li a:hover {
+    color: #723c0d;
+}
+/* Product List */
+.product-list {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+  background-image: url("user-3.png");
+  margin-top:30px;
+}
+
+.product {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 30%;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.product h2 {
+  margin-bottom: 10px;
+  font-family: 'Serif	', Georgia;
+}
+
+.product p {
+  margin-bottom: 15px;
+  color: #872323;
+  font-family: 'Garamond', Serif;
+  font-size:30px;
+}
+
+.product button {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product button:hover {
+  background-color: #218838;
+}
+
+/* Cart and Summary Sections */
+.cart-section, .order-summary, .bill-section {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  
+}
+
+.cart-section h2, .order-summary h2, .bill-section h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.cart-items {
+  list-style-type: none;
+  margin-bottom: 15px;
+}
+
+.cart-items li {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-items li button {
+  background-color: #dc3545;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-items li button:hover {
+  background-color: #c82333;
+}
+
+/* Total Price */
+p {
+  font-size: 18px;
+  color: #333;
+  text-align: right;
+}
+
+#checkoutButton {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+#checkoutButton:hover {
+  background-color: #0056b3;
+}
+
+/* Billing Form */
+.bill-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.bill-section label {
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.bill-section input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.bill-section button {
+  background-color: #28a745;
+  color: white;
+  padding: 20px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bill-section button:hover {
+  background-color: #218838;
+}
+/* Header Section */
+.header {
+    background-color: #2c3e50;
+    padding: 100px 0;
+    color: white ;
+	text-align: center;
+	font-family:'Fantasy',Papyrus;
+	font-size: 50px;
+	border-radius: 15px;
+}
+.h1{
+	font-family: 'Fantasy', Papyrus;
+	color: #333;
+	
+}
+.backimage{
+background-image: url("E:\pro\option 2\photos\pexels-fwstudio-33348-164005.jpg");
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .product-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product {
+    width: 80%;
+  }
+
+  .cart-section, .order-summary, .bill-section {
+    width: 100%;
+  }
+}

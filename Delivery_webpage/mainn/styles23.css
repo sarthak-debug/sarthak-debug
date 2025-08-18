@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("D:/pro/option 2/photos/bck.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 3.5rem;
+    font-family: 'Dancing Script', cursive; /* Apply the sweet font */
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.course-button {
+    padding: 15px 30px;
+    font-size: 20px; /* Increased font size */
+    color: white;
+    background-color: #ff6f61; /* A sweet color for the button */
+    border: none;
+    border-radius: 25px; /* Rounded buttons for a softer look */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+    font-family: 'Dancing Script', cursive; /* Apply the sweet font */
+}
+
+.course-button:hover {
+    background-color: #ff4f4f; /* Darker shade on hover */
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Adds a shadow on hover */
+}
+
+.course-button:active {
+    background-color: #e03e3e; /* Darker shade on active */
+    transform: scale(0.95);
+}
